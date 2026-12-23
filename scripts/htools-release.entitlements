@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- 沙盒：与工程里的 ENABLE_APP_SANDBOX = YES 一致 -->
+	<key>com.apple.security.app-sandbox</key>
+	<true/>
+	<!-- 只读的用户选择文件权限：目前工具不外读写文件，保留最小面 -->
+	<key>com.apple.security.files.user-selected.read-only</key>
+	<true/>
+	<!--
+	  刻意不包含 com.apple.security.get-task-allow：
+	  Xcode 用 Apple Development 身份构建时会自动写入它（允许调试器附加），
+	  带它的包无法通过 Gatekeeper 分发。本脚本重新签名时用它覆盖掉。
+	-->
+</dict>
+</plist>

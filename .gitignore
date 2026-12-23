@@ -1,0 +1,19 @@
+# Xcode 构建产物
+build/
+DerivedData/
+dist/
+
+# Swift Package Manager 构建产物
+HLogic/.build/
+.swiftpm/
+
+# Xcode 用户数据
+xcuserdata/
+*.xcuserstate
+
+# macOS 系统文件
+.DS_Store
+
+graphify-out
+
+.openidea
